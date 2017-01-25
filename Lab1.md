@@ -16,7 +16,7 @@
 
 Class Diagram:
 
-
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab1/Documentation/ASE-Lab1-UML%20Diagram.PNG)
 
 
 
