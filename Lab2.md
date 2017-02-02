@@ -15,3 +15,5 @@ https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/S
 
 https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-Directions%20and%20weather%20details.PNG
 
+https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-Directions%20given.PNG
+
