@@ -10,18 +10,18 @@ Create Wire frames and a web application with at least 3 pages:Login: Create 2 b
 2.Wireframes are also done 
 
 **Screenshots for HtmlPage:**
+![]( https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot%20with%20directions%20and%20weather.PNG)
 
-https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot%20with%20directions%20and%20weather.PNG
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-Directions%20and%20weather%20details.PNG)
 
-https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-Directions%20and%20weather%20details.PNG
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-Directions%20given.PNG)
 
-https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-Directions%20given.PNG
-
-https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-LoginPage.PNG
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-LoginPage.PNG)
 
 
-https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-RegisterPage.PNG
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-RegisterPage.PNG)
+![]( https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/WireFrame.Google%20Webservices.PNG)
 
-https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/WireFrame.Google%20Webservices.PNG
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/WireFrame.LoginPage.PNG)
 
-https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/WireFrame.LoginPage.PNG
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/WireFrame.RegisterPage.PNG)
