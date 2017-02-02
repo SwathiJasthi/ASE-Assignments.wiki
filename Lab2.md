@@ -11,3 +11,7 @@ Create Wire frames and a web application with at least 3 pages:Login: Create 2 b
 
 Screenshots for HtmlPage:
 
+https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot%20with%20directions%20and%20weather.PNG
+
+
+
