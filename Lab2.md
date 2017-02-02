@@ -13,5 +13,5 @@ Screenshots for HtmlPage:
 
 https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot%20with%20directions%20and%20weather.PNG
 
-
+https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-Directions%20and%20weather%20details.PNG
 
