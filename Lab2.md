@@ -20,6 +20,11 @@ Create Wire frames and a web application with at least 3 pages:Login: Create 2 b
 
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-RegisterPage.PNG)
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/LoginPage-Checking.PNG)
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Register_checking.PNG)
+
 ![]( https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/WireFrame.Google%20Webservices.PNG)
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/WireFrame.LoginPage.PNG)
