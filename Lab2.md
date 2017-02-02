@@ -9,7 +9,7 @@ Create Wire frames and a web application with at least 3 pages:Login: Create 2 b
 1.Created HtmlPage
 2.Wireframes are also done 
 
-Screenshots for HtmlPage:
+**Screenshots for HtmlPage:**
 
 https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot%20with%20directions%20and%20weather.PNG
 
@@ -20,4 +20,5 @@ https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/S
 https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-LoginPage.PNG
 
 
+https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-RegisterPage.PNG
 
