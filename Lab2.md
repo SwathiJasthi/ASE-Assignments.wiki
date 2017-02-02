@@ -22,3 +22,4 @@ https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/S
 
 https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/Screenshot-RegisterPage.PNG
 
+https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab2/Documentation/WireFrame.Google%20Webservices.PNG
