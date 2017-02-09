@@ -1,6 +1,6 @@
-**                                                       Assignment3:**
+                                         ** Assignment3:**                                                    
 **Name:SwathiJasthi**
-**ClassNO:35                                                                                                                  **
+**ClassNO:35**
 
 
 
@@ -13,6 +13,25 @@
 
 **Answer:**
 Step1: Created an Facebook DeveloperAccount.
+
 Step2: Copied AppID and SecretCode to Autho.com.
-Step3:Created a LoginPage
+
+Step3: Created a LoginPage.
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/loginPage-Screenshot.PNG)
+
+Step4: Signin the page with favourite social network like Facebook,Google etc.
+Facebook:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/loginPage-redirecting%20to%20facebook-Screenshot.PNG)
+
+Google:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/Google-screenshot.PNG)
+
+Step5: Authenticating Credentials.
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/facebookInvalidCredentials-Screenshot.PNG)
+
+Step6: Registering an account if not exists.
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/registerPage-Screenshot.PNG)
+
+Step7: Created HomePage"Voice to Text Conversion"
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/facebookLogin-Home-screenshot.PNG)
+
