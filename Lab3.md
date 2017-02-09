@@ -14,10 +14,13 @@
 **Answer:**
 Step1: Created an Facebook DeveloperAccount.
 
+
 Step2: Copied AppID and SecretCode to Autho.com.
+
 
 Step3: Created a LoginPage.
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/loginPage-Screenshot.PNG)
+
 
 Step4: Signin the page with favourite social network like Facebook,Google etc.
 Facebook:
@@ -26,12 +29,23 @@ Facebook:
 Google:
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/Google-screenshot.PNG)
 
+
 Step5: Authenticating Credentials.
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/facebookInvalidCredentials-Screenshot.PNG)
+
 
 Step6: Registering an account if not exists.
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/registerPage-Screenshot.PNG)
 
+
 Step7: Created HomePage"Voice to Text Conversion"
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/facebookLogin-Home-screenshot.PNG)
+
+
+Converting Voice to Text:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/VoicetoText_screenshot.PNG)
+
+Providing sentiment Analysis:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab3/Documentation/SentimentAnalysis-screenshot.PNG)
+
 
