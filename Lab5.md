@@ -53,15 +53,17 @@
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/UploadedDP.jpeg)
 
 
-
 ****Details entered into application****
 
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/EnteredDetails.jpeg)
 
 
+****Location of the person****
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/Location.jpeg)
+
+****Exact Location****
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/ExactLocation.jpeg)
 
