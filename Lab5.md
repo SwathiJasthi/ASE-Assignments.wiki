@@ -15,18 +15,18 @@
 
 **Solution:**
 
-On launching the application:
+**On launching the application:**
 
-**Application looks like **
+****Application looks like ****
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/appIcon.jpeg)
 
-**First page of the application is shown as**
+****First page of the application is shown as****
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/RegistePage.jpeg)
 
-**User should  fill the details and upload the photo to get the location of the picture taken**
-**User can either upload a photo from gallery or take a new one.**
+****User should  fill the details and upload the photo to get the location of the picture taken****
+****User can either upload a photo from gallery or take a new one.****
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/OptionsForCamera.jpeg)
 
