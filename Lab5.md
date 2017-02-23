@@ -1,1 +1,40 @@
-bcjkcbc
+****                                          #  **ASE-Lab5 Assignment******
+
+****J.Swathi****
+****16233317****
+
+****Question:Design an Android application for users’ signup ****
+
+****a. This will manage a user’s profile such as First name, Last name, Image, Address etc. ****
+
+****b. The image should be populated by using Camera or Gallery. ****
+
+****c. The address should be populated using Location Manager. ****
+
+****d. After Signup, show an Activity named “Home” which has a Map with Custom Marker (Use the image from Signup form) at the current location.****
+
+**Solution:**
+
+On launching the application, application looks like 
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/appIcon.jpeg)
+first page of the application is shown as
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/RegistePage.jpeg)
+
+User should  fill the details and upload the photo to get the location of the picture taken
+User can either upload a photo from gallery or take a new one.
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/OptionsForCamera.jpeg)
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/Gallery.jpeg)
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/UploadedDP.jpeg)
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/EnteredDetails.jpeg)
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/Location.jpeg)
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab5/Documentation/ExactLocation.jpeg)
+
+
+
