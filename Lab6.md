@@ -17,7 +17,7 @@ Recipe Is Entered:
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab6/Documentation/Screenshot_1488424823.png)
 
 
-![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab6/Documentation/Screenshot_1488424823.png)
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab6/Documentation/Screenshot_1488424828.png)
 
 
 URL is displayed to corresponding recipe:
