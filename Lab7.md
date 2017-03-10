@@ -6,6 +6,10 @@ Complete the following tasks with Ionic Framework:
 3.Also create a mobile application related to your project. Application should have good UI/UX. Design a good UI using a wireframe tool.
  4.Write at least 3 unit test cases related to your application.
 
+WireFrames:
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/wireframe.PNG)
+
 Step1: Login and Register Page:
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(106).png)
@@ -37,5 +41,10 @@ Deploying in mobile:
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/sresult1.PNG)
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/sresult2.PNG)
+
+
+TestCases:
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/TestCase.PNG)
 
 
