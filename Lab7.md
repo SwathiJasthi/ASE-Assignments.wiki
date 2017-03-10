@@ -20,11 +20,11 @@ Enter the movie the name:
 
 Displaying the results of movie(used uClassify API & OMDB API for collecting movie data):
 
-https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(110).png
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(110).png)
 
 Plot Analysis:
 
-https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(112).png
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(112).png)
 
 Deploying in mobile:
 
