@@ -10,41 +10,41 @@
 
 Answer:
 1.Used Cordova Plugin.
-LoginPage:
+**LoginPage:**
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(106).png)
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(107).png)
 
-Register Page:
+**Register Page:**
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(114).png)
 
-HomePage:
+**HomePage:**
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(108).png)
 
-Results:
+**Results:**
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(110).png)
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(111).png)
 
-Using Splash Screen:
+**Using Splash Screen:**
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(120).png)
 
-Using Yslow:
-Login Page:
+**Using Yslow:**
+**Login Page:**
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(123).png)
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(129).png)
 
-Register Page:
+**Register Page:**
 
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(130).png)
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(124).png)
 
-Home Page:
+**Home Page:**
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(125).png)
 
