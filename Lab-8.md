@@ -22,9 +22,30 @@ Register Page:
 HomePage:
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(108).png)
+
+Results:
+
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(110).png)
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(111).png)
 
-Using Yslow:
+Using Splash Screen:
 
 ![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(120).png)
+
+Using Yslow:
+Login Page:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(123).png)
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(129).png)
+
+Register Page:
+
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(130).png)
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(124).png)
+
+Home Page:
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(125).png)
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(128).png)
