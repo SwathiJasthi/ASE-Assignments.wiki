@@ -12,6 +12,19 @@ Answer:
 1.Used Cordova Plugin.
 LoginPage:
 
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(106).png)
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(107).png)
+
 Register Page:
 
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(114).png)
+
 HomePage:
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(108).png)
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(110).png)
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab7/Documentation/Screenshot%20(111).png)
+
+Using Yslow:
+
+https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(120).png
