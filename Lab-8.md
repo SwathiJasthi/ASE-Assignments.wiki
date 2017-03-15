@@ -27,4 +27,4 @@ HomePage:
 
 Using Yslow:
 
-https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(120).png
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab8/Documentation/Screenshot%20(120).png)
