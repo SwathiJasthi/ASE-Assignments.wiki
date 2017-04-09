@@ -9,3 +9,7 @@
 **3.Deploy your application on to Amazon instance and share**
 
 Solution:
+
+This application is mainly to perform CRUD operations in Mongo DB with REST Service. Application contains Login page where the Admin has to login with valid details. After login list of students are fetched from Mongo DB and displayed on Home Screen. Admin can also add new student details. Apart from this admin can update the student details and can delete the existing student. This application is deployed in Amazon AWS and can view in the below URL
+"studentdb-env.us-west-2.elasticbeanstalk.com"
+
