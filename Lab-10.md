@@ -14,3 +14,55 @@ This application is mainly to perform CRUD operations in Mongo DB with REST Serv
 
 "studentdb-env.us-west-2.elasticbeanstalk.com"
 
+
+Using Mongo Drivers:
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/1.PNG)
+
+On Successful Running:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/2.PNG)
+
+RegisterPage:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/registration%20page.PNG)
+
+On Successful Registration ..User is directed to Login:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/Signin.PNG)
+
+
+Registering Student Details:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/Addto%20Database.PNG)
+
+Entered Details:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/Details%20for%20database.PNG)
+
+On Successful Storing:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/Details%20of%20database.PNG)
+
+Deleting the Details:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/Output%20after%20deleted.PNG)
+
+On Successful Deletion:
+
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/Succes%20delete.PNG)
+
+Updating Details:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/Updated%20output.PNG)
+
+On Sucessful Updation:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/Succesful%20Update.PNG)
+
+Details in MongoDB:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/MongoDb%20data.PNG)
+
+AWS File Deployment:
+After successful uploading  and deploying of file  
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/Aws%20running.PNG)
+
+Result:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/Healthook.PNG)
+
+Link:
+![](https://github.com/SwathiJasthi/ASE-Assignments/blob/master/Lab10/Documentation/linkAws.PNG)
+
+
+
